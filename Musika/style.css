@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4ead5;
+    font-family:'Playfair Display', serif;
+    color:#4b3522;
+}
+
+.cover{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+    background:linear-gradient(
+        rgba(244,234,213,.85),
+        rgba(244,234,213,.85)
+    );
+}
+
+.cover-content{
+    max-width:800px;
+}
+
+.cover h1{
+    font-size:4rem;
+}
+
+.cover h2{
+    font-family:'Caveat', cursive;
+    font-size:2.5rem;
+    margin:15px 0;
+}
+
+.cover p{
+    line-height:1.8;
+    margin:20px 0;
+}
+
+button{
+    padding:14px 28px;
+    border:none;
+    cursor:pointer;
+    border-radius:10px;
+    font-size:1rem;
+    background:#8b5e3c;
+    color:white;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+    padding:50px 25px;
+    scroll-margin-top:40px;
+}
+
+.polaroid{
+    background:white;
+    padding:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+    border-radius:5px;
+    transition:.3s;
+}
+
+.polaroid:nth-child(even){
+    transform:rotate(1deg);
+}
+
+.polaroid:nth-child(odd){
+    transform:rotate(-1deg);
+}
+
+.polaroid:hover{
+    transform:scale(1.03);
+}
+
+.polaroid img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+}
+
+.caption{
+    text-align:center;
+    margin-top:15px;
+}
+
+.caption h3{
+    font-family:'Caveat', cursive;
+    font-size:2rem;
+}
+
+.caption p{
+    margin-top:10px;
+    line-height:1.7;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    font-family:'Caveat', cursive;
+    font-size:2rem;
+}
+/* Vintage paper effect */
+
+body{
+    background:
+    repeating-linear-gradient(
+        0deg,
+        #f4ead5,
+        #f4ead5 40px,
+        #efe1c3 40px,
+        #efe1c3 80px
+    );
+}
+
+.polaroid{
+    position:relative;
+    background:#fffef8;
+    padding:15px 15px 30px;
+    border:1px solid #d8c7a5;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.tape{
+    position:absolute;
+    width:80px;
+    height:25px;
+    background:rgba(255,255,200,.55);
+    top:-10px;
+}
+
+.tape.left{
+    left:20px;
+    transform:rotate(-15deg);
+}
+
+.tape.right{
+    right:20px;
+    transform:rotate(15deg);
+}
+
+.poem{
+    white-space:normal;
+    line-height:2;
+    margin-top:15px;
+    text-align:left;
+    padding:10px;
+    font-size:1rem;
+}
+
+.caption h3{
+    margin-top:10px;
+    font-size:2rem;
+    text-align:center;
+}
+
+audio{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
